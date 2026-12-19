@@ -1,0 +1,7 @@
+{
+  "id": "quote-codex-style",
+  "description": "Codex-style text selection, quotes and side chats for Paseo",
+  "requirements": {
+    "paseo": ">=0.21.1"
+  }
+}

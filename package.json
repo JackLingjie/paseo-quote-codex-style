@@ -1,0 +1,41 @@
+{
+  "name": "paseo-quote-codex-style",
+  "version": "0.1.0",
+  "files": [
+    "paseo-plugin.json",
+    "index.client.tsx",
+    "client/"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.21.1",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  },
+  "description": "Codex-style text selection, quotes and side chats for Paseo",
+  "license": "MIT",
+  "author": "JackLingjie",
+  "contributors": ["Chechulin Serhii"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JackLingjie/paseo-quote-codex-style.git"
+  },
+  "homepage": "https://github.com/JackLingjie/paseo-quote-codex-style#readme",
+  "bugs": {
+    "url": "https://github.com/JackLingjie/paseo-quote-codex-style/issues"
+  },
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "codex-style",
+    "quote",
+    "reply",
+    "chat"
+  ]
+}
