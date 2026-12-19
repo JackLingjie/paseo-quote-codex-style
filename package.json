@@ -3,8 +3,10 @@
   "version": "0.1.0",
   "files": [
     "paseo-plugin.json",
+    "OVERVIEW.md",
     "index.client.tsx",
-    "client/"
+    "client/",
+    "assets/"
   ],
   "scripts": {
     "typecheck": "tsc --noEmit"

@@ -1,6 +1,18 @@
 {
   "id": "quote-codex-style",
+  "name": "Quote — Codex style",
   "description": "Codex-style text selection, quotes and side chats for Paseo",
+  "media": [
+    "assets/selection-bar.png",
+    "assets/selection-bar-option.png",
+    "assets/side-chat-selection.png"
+  ],
+  "translations": {
+    "zh-CN": {
+      "name": "引用 — Codex 风格",
+      "description": "仿 Codex 的选区工具条、引用和侧聊"
+    }
+  },
   "requirements": {
     "paseo": ">=0.21.1"
   }
